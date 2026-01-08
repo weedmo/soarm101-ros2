@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>so-arm-101_bridge</name>
+  <version>0.0.0</version>
+  <description>ROS2 bridge for SO-ARM-101 robot with URDF-based topic publishing</description>
+  <maintainer email="jjoonmo0212@gmail.com">weed</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>trajectory_msgs</depend>
+  <depend>urdf</depend>
+  <depend>urdfdom</depend>
+
+  <!-- rosbridge for WebSocket communication -->
+  <exec_depend>rosbridge_server</exec_depend>
+  <exec_depend>rosbridge_library</exec_depend>
+  <exec_depend>rosapi</exec_depend>
+
+  <!-- roslibpy for Python client (installed via pip) -->
+  <!-- pip install roslibpy -->
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

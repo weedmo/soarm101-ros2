@@ -1,0 +1,17 @@
+# Requirements for Conda environment (No ROS)
+# Install with: pip install -r requirements_conda.txt
+
+# rosbridge communication (replaces ZMQ)
+roslibpy>=1.5.0
+
+# Optional: numpy for numerical operations
+numpy>=1.20.0
+
+# Motor control dependencies (for direct motor access)
+pyserial>=3.5
+deepdiff>=7.0.1
+tqdm>=4.64.0
+feetech-servo-sdk>=1.0.0
+
+# Legacy: ZMQ support (deprecated, use roslibpy instead)
+# pyzmq>=25.0.0
